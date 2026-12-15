@@ -138,3 +138,4 @@ terraform destroy -var-file="dev.tfvars"
 ```
 
 Use the same `.tfvars` file that was used for the deployment.
+im updateing somethisng in the read me
