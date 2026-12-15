@@ -2,7 +2,7 @@ name: Terraform-IaC
 on:
   push:
     branches:
-      - main
+      - batch/july26
 
 jobs:
   deploy:
